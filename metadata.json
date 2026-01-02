@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DLD-AudioScope",
+  "description": "A deep learning-based medical research tool for automatically diagnosing Developmental Language Disorder (DLD) in children via audio analysis and Mel spectrogram visualization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
